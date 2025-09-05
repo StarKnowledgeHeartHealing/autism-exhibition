@@ -1,0 +1,49 @@
+{
+  "site": {
+    "title": "自闭症主题展｜线上展厅",
+    "nav": [
+      { "path": "/", "label": "首页" },
+      { "path": "/science", "label": "核心科普" },
+      { "path": "/qna", "label": "互动问答" },
+      { "path": "/online", "label": "线上同步" }
+    ]
+  },
+  "home": {
+    "posters": [
+      { "title": "什么是自闭症谱系？", "description": "以图文形式科普核心概念。", "imageSrc": "/autism-exhibition/images/poster1.jpg" },
+      { "title": "如何理解感官过载？", "description": "视觉、听觉、触觉的差异与挑战。", "imageSrc": "/autism-exhibition/images/poster2.jpg" },
+      { "title": "接纳与支持", "description": "从家庭到社会的友好与支持。", "imageSrc": "/autism-exhibition/images/poster3.jpg" }
+    ]
+  },
+  "science": {
+    "sections": [
+      {
+        "title": "核心概念",
+        "cards": [
+          { "title": "谱系多样性", "description": "每个人都不同，支持也应个性化。", "imageSrc": "/autism-exhibition/images/science1.jpg" },
+          { "title": "感官差异", "description": "对声音、光线、触感的独特体验。", "imageSrc": "/autism-exhibition/images/science2.jpg" }
+        ]
+      },
+      {
+        "title": "沟通与社交",
+        "cards": [
+          { "title": "沟通风格", "description": "直白具体、可视化更友好。", "imageSrc": "/autism-exhibition/images/science3.jpg" }
+        ]
+      }
+    ]
+  },
+  "qna": {
+    "questions": [
+      "在嘈杂环境中，你最难受的是什么？",
+      "当你需要休息时，会如何表达？"
+    ]
+  },
+  "online": {
+    "videos": [
+      { "title": "展览回顾短片", "src": "/autism-exhibition/videos/recap.mp4", "poster": "/autism-exhibition/images/recap-poster.jpg" }
+    ],
+    "embeds": [
+      { "title": "公众号文章", "url": "https://mp.weixin.qq.com/" }
+    ]
+  }
+}

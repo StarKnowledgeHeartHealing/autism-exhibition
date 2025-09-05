@@ -1,0 +1,49 @@
+{
+  "site": {
+    "title": "Autism Exhibition | Online Pavilion",
+    "nav": [
+      { "path": "/", "label": "Home" },
+      { "path": "/science", "label": "Science" },
+      { "path": "/qna", "label": "Q&A" },
+      { "path": "/online", "label": "Online" }
+    ]
+  },
+  "home": {
+    "posters": [
+      { "title": "What is Autism Spectrum?", "description": "Key concepts explained.", "imageSrc": "/autism-exhibition/images/poster1.jpg" },
+      { "title": "Understanding Sensory Overload", "description": "Differences in senses.", "imageSrc": "/autism-exhibition/images/poster2.jpg" },
+      { "title": "Acceptance & Support", "description": "From family to society.", "imageSrc": "/autism-exhibition/images/poster3.jpg" }
+    ]
+  },
+  "science": {
+    "sections": [
+      {
+        "title": "Core Concepts",
+        "cards": [
+          { "title": "Spectrum Diversity", "description": "Support should be individualized.", "imageSrc": "/autism-exhibition/images/science1.jpg" },
+          { "title": "Sensory Differences", "description": "Unique experiences to stimuli.", "imageSrc": "/autism-exhibition/images/science2.jpg" }
+        ]
+      },
+      {
+        "title": "Communication & Social",
+        "cards": [
+          { "title": "Communication Styles", "description": "Concrete, visual helps.", "imageSrc": "/autism-exhibition/images/science3.jpg" }
+        ]
+      }
+    ]
+  },
+  "qna": {
+    "questions": [
+      "What bothers you most in noisy environments?",
+      "How do you express the need for a break?"
+    ]
+  },
+  "online": {
+    "videos": [
+      { "title": "Recap Clip", "src": "/autism-exhibition/videos/recap.mp4", "poster": "/autism-exhibition/images/recap-poster.jpg" }
+    ],
+    "embeds": [
+      { "title": "WeChat Articles", "url": "https://mp.weixin.qq.com/" }
+    ]
+  }
+}

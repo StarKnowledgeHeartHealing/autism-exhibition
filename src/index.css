@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light dark; }
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: #fff4f2; /* 粉橙色浅背景 */
+  color: #4b2e2b; /* 深棕色文字，温和可读 */
+}
+
+a { color: #ff8a65; } /* 粉橙色链接 */
+
+.container {
+  max-width: 1024px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* 按钮粉橙色主题 */
+.btn-primary {
+  background: #ffb085; /* 粉橙色 */
+  color: #fff;
+}
+.btn-primary:hover { background: #ff8a65; }
+.btn-secondary { background: #ffe0d3; color: #ff8a65; }
+.btn-secondary:hover { background: #ffd1b3; }
